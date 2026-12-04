@@ -12,7 +12,7 @@ Bilmeniz gerekenler
 
 Lisans
 
-Metin Dinleyici özgür ve ücretsiz bir yazılımdır. Copyright (C) 2026 Berkay Çelik <berkcel@gmail.com>.
+Metin Dinleyici özgür ve ücretsiz bir yazılımdır. Copyright (C) 2026 Berkay Çelik <info@berkaycelik.net>.
 GNU Affero Genel Kamu Lisansı sürüm 3 veya sonraki sürümleri (AGPL-3.0-or-later) ve NOTICE dosyasındaki ek koşullar kapsamında dağıtılır. Program HİÇBİR GARANTİ OLMAKSIZIN sunulur.
 
 Programı başkalarına verdiğinizde kaynak kodunu da vermelisiniz; kaynak kodu, kurulum klasöründeki "kaynak_kod" klasöründe hazır bulunur. Yazar atfı ve telif bildirimleri kaldırılamaz; değiştirilmiş sürümler, değiştirildiklerini ve kimin tarafından değiştirildiğini açıkça belirtmelidir.

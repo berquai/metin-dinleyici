@@ -1,4 +1,4 @@
-# Metin Dinleyici — Copyright (C) 2026 Berkay Çelik <berkcel@gmail.com>
+# Metin Dinleyici — Copyright (C) 2026 Berkay Çelik <info@berkaycelik.net>
 # SPDX-License-Identifier: AGPL-3.0-or-later  (ek koşullar için NOTICE dosyasına bakın)
 """Metin temizleme, cümle bölme ve görüntülenecek belgenin kurulması."""
 import re

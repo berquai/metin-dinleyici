@@ -1,5 +1,5 @@
 # Metin Dinleyici — PDF / EPUB / DOCX / TXT sesli okuyucu
-# Copyright (C) 2026 Berkay Çelik <berkcel@gmail.com>
+# Copyright (C) 2026 Berkay Çelik <info@berkaycelik.net>
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
 # Bu program özgür yazılımdır: GNU Affero Genel Kamu Lisansı'nın 3. sürümü ya da (tercihinize

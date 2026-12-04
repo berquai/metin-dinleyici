@@ -1,4 +1,4 @@
-# Metin Dinleyici — Copyright (C) 2026 Berkay Çelik <berkcel@gmail.com>
+# Metin Dinleyici — Copyright (C) 2026 Berkay Çelik <info@berkaycelik.net>
 # SPDX-License-Identifier: AGPL-3.0-or-later  (ek koşullar için NOTICE dosyasına bakın)
 """Yardımcı arayüz bileşenleri: katlanabilir bölüm, kısalan etiket, tam ekran denetim çubuğu."""
 from PySide6.QtCore import QEvent, QObject, Qt, QTimer, Signal

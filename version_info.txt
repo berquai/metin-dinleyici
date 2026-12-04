@@ -22,7 +22,7 @@ VSVersionInfo(
         StringStruct('OriginalFilename', 'MetinDinleyici.exe'),
         StringStruct('ProductName', 'Metin Dinleyici'),
         StringStruct('ProductVersion', '4.7.7'),
-        StringStruct('Comments', 'berkcel@gmail.com')
+        StringStruct('Comments', 'info@berkaycelik.net')
       ])
     ]),
     VarFileInfo([VarStruct('Translation', [0x041F, 1200])])

@@ -1,4 +1,4 @@
-# Metin Dinleyici — Copyright (C) 2026 Berkay Çelik <berkcel@gmail.com>
+# Metin Dinleyici — Copyright (C) 2026 Berkay Çelik <info@berkaycelik.net>
 # SPDX-License-Identifier: AGPL-3.0-or-later  (ek koşullar için NOTICE dosyasına bakın)
 """Kullanım kılavuzu: içindekiler, arama ve bölümler (Yardım › Kullanım Kılavuzu, F1)."""
 import html
@@ -441,7 +441,7 @@ kapaklar, otomatik güvenlik kopyaları). Ayarlar Windows kayıt defterinde.</li
 <p><b>{APP_NAME} {APP_VERSION}</b> — Berkay Çelik tarafından kişisel bir proje olarak geliştirilmiş, ücretsiz ve
 açık kaynaklı bir yazılımdır. GNU AGPL v3 veya sonraki sürümleri ve NOTICE dosyasındaki ek koşullar kapsamında
 dağıtılır; yazar atfı lisans gereği korunur. Ayrıntılar: Yardım › {APP_NAME} Hakkında › Lisans ve Bildirimler.</p>
-<p>İletişim: berkcel@gmail.com</p>
+<p>İletişim: info@berkaycelik.net</p>
 """),
 ]
 

@@ -2,7 +2,7 @@
 
 PDF, EPUB, DOCX ve TXT belgeleri için sesli okuma uygulaması.
 
-Copyright © 2026 Berkay Çelik · <berkcel@gmail.com>
+Copyright © 2026 Berkay Çelik · <info@berkaycelik.net>
 Lisans: **AGPL-3.0-or-later**, yazar atfını koruyan ek koşullarla (bkz. `NOTICE`).
 
 ## Çalıştırma
