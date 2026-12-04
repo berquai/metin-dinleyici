@@ -121,6 +121,9 @@ packaging/
 
 ## Sürüm notları
 
+### 4.7.8
+- İletişim adresi info@berkaycelik.net olarak güncellendi (Kılavuz, Hakkında, kurulum ve lisans dosyaları).
+
 ### 4.7.7
 - **F kısayolu (Follow):** “Okunan metni takip et” artık tek tuşla, <kbd>F</kbd> ile açılıp kapanır (eski
   Ctrl+Shift+F de çalışmaya devam eder). Elle kaydırınca takip kapandığında durum çubuğu F'yi hatırlatır.
